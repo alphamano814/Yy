@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghumna Jaam | Explore Nepal. Create Memories.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>✈ Free Cancellation</span>
+    <span>🏆 Best Price Guarantee</span>
+    <span>🔒 Secure Booking</span>
+    <span>☎ 24/7 Customer Support</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="logo">
+      <span class="logo-icon">🏔️</span>
+      <span class="logo-text">
+        GHUMNA JAAM
+        <small>Explore Nepal. Create Memories.</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a>
+      <a href="#hotels">Hotels</a>
+      <a href="#flights">Flights</a>
+      <a href="#blog">Blog</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="icon-btn" aria-label="Search">🔍</button>
+      <button class="icon-btn" aria-label="Wishlist">♡</button>
+      <button class="icon-btn" aria-label="Account">👤</button>
+      <a href="#contact" class="btn btn-primary nav-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-content reveal">
+      <h1>Explore Nepal<br>Create <span class="script">Memories</span></h1>
+      <p class="hero-sub">Discover breathtaking destinations, exclusive travel packages, and unforgettable experiences across Nepal and beyond.</p>
+      <div class="hero-btns">
+        <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+        <a href="#packages" class="btn btn-outline">View Packages</a>
+      </div>
+      <div class="hero-trust">
+        <div class="avatars">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Traveler">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Traveler">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Traveler">
+          <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Traveler">
+        </div>
+        <span>Trusted by <strong class="counter" data-target="250000">0</strong>+ happy travelers</span>
+      </div>
+    </div>
+
+    <div class="hero-media reveal">
+      <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=900&q=80" alt="Traveler overlooking Nepal mountains and lake" class="hero-img">
+      <div class="offer-card floating">
+        <span class="offer-star">★ Special Offer</span>
+        <p>Get up to</p>
+        <h3>30% OFF</h3>
+        <p>On all bookings</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH WIDGET -->
+  <div class="search-card reveal">
+    <div class="search-tabs">
+      <button class="tab active" data-tab="flights">✈ Flights</button>
+      <button class="tab" data-tab="hotels">🏨 Hotels</button>
+      <button class="tab" data-tab="packages">🎒 Packages</button>
+      <button class="tab" data-tab="activities">🎡 Activities</button>
+    </div>
+    <form class="search-form" id="searchForm">
+      <div class="field">
+        <label>From</label>
+        <input type="text" value="Kathmandu (KTM)" name="from" required>
+      </div>
+      <div class="field">
+        <label>To</label>
+        <input type="text" value="Pokhara, Nepal" name="to" required>
+      </div>
+      <div class="field">
+        <label>Check-In</label>
+        <input type="date" name="checkin" required>
+      </div>
+      <div class="field">
+        <label>Check-Out</label>
+        <input type="date" name="checkout" required>
+      </div>
+      <div class="field">
+        <label>Travelers</label>
+        <input type="text" value="2 Adults, 1 Child" name="travelers" required>
+      </div>
+      <button type="submit" class="btn btn-primary search-btn">Search Now</button>
+    </form>
+  </div>
+</section>
+
+<!-- POPULAR DESTINATIONS -->
+<section class="section" id="destinations">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Popular Destinations <span>🧭</span></h2>
+      <a href="#" class="view-all">View All Destinations →</a>
+    </div>
+
+    <div class="slider-wrap">
+      <button class="slider-btn prev" id="destPrev" aria-label="Previous">‹</button>
+      <div class="dest-slider" id="destSlider">
+        <div class="dest-card reveal">
+          <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1544986581-efac024faf62?w=500&q=80')">
+            <span class="badge badge-orange">-30%</span>
+          </div>
+          <div class="dest-info">
+            <h4>Pokhara</h4>
+            <p>Starting from $199 <span class="rating">★ 4.8</span></p>
+          </div>
+        </div>
+        <div class="dest-card reveal">
+          <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=500&q=80')">
+            <span class="badge badge-green">-25%</span>
+          </div>
+          <div class="dest-info">
+            <h4>Mustang</h4>
+            <p>Starting from $299 <span class="rating">★ 4.7</span></p>
+          </div>
+        </div>
+        <div class="dest-card reveal">
+          <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1602301413732-9926ce6fabc4?w=500&q=80')">
+            <span class="badge badge-purple">-20%</span>
+          </div>
+          <div class="dest-info">
+            <h4>Chitwan</h4>
+            <p>Starting from $149 <span class="rating">★ 4.9</span></p>
+          </div>
+        </div>
+        <div class="dest-card reveal">
+          <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1571401835393-8c5f35328320?w=500&q=80')">
+            <span class="badge badge-red">-35%</span>
+          </div>
+          <div class="dest-info">
+            <h4>Lumbini</h4>
+            <p>Starting from $99 <span class="rating">★ 4.9</span></p>
+          </div>
+        </div>
+        <div class="dest-card reveal">
+          <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=500&q=80')">
+            <span class="badge badge-orange">-25%</span>
+          </div>
+          <div class="dest-info">
+            <h4>Rara Lake</h4>
+            <p>Starting from $349 <span class="rating">★ 4.8</span></p>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn next" id="destNext" aria-label="Next">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOP DEALS + PACKAGES -->
+<section class="section bg-alt" id="packages">
+  <div class="container">
+    <div class="deals-grid">
+      <div class="deals-promo reveal">
+        <h3>Top Deals<br>This Week</h3>
+        <p>Limited time offers. Don't miss out!</p>
+        <a href="#" class="btn btn-white">Grab Deals →</a>
+        <span class="promo-icon plane">✈</span>
+        <span class="promo-icon globe">🌍</span>
+      </div>
+
+      <div class="pkg-card reveal">
+        <span class="badge pkg-badge best">Best Seller</span>
+        <div class="pkg-img" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=500&q=80')"></div>
+        <div class="pkg-info">
+          <h4>Everest Base Camp Trek</h4>
+          <p class="pkg-duration">12 Days / 11 Nights</p>
+          <div class="pkg-price">
+            <span class="old">$899</span>
+            <span class="new">$699</span>
+          </div>
+          <a href="#" class="view-details">View Details →</a>
+        </div>
+      </div>
+
+      <div class="pkg-card reveal">
+        <span class="badge pkg-badge hot">Hot Deal</span>
+        <div class="pkg-img" style="background-image:url('https://images.unsplash.com/photo-1602301413732-9926ce6fabc4?w=500&q=80')"></div>
+        <div class="pkg-info">
+          <h4>Pokhara Adventure</h4>
+          <p class="pkg-duration">5 Days / 4 Nights</p>
+          <div class="pkg-price">
+            <span class="old">$549</span>
+            <span class="new">$399</span>
+          </div>
+          <a href="#" class="view-details">View Details →</a>
+        </div>
+      </div>
+
+      <div class="pkg-card reveal">
+        <span class="badge pkg-badge new">New Offer</span>
+        <div class="pkg-img" style="background-image:url('https://images.unsplash.com/photo-1571401835393-8c5f35328320?w=500&q=80')"></div>
+        <div class="pkg-info">
+          <h4>Muktinath Pilgrimage</h4>
+          <p class="pkg-duration">4 Days / 3 Nights</p>
+          <div class="pkg-price">
+            <span class="old">$399</span>
+            <span class="new">$299</span>
+          </div>
+          <a href="#" class="view-details">View Details →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST FEATURES -->
+<section class="section features-section">
+  <div class="container features-grid">
+    <div class="feature-box reveal">
+      <span class="feature-icon" style="background:#FEF3C7">🏅</span>
+      <p>Best Price<br>Guarantee</p>
+    </div>
+    <div class="feature-box reveal">
+      <span class="feature-icon" style="background:#D1FAE5">🎧</span>
+      <p>24/7 Support<br>We are here</p>
+    </div>
+    <div class="feature-box reveal">
+      <span class="feature-icon" style="background:#FEE2E2">🔒</span>
+      <p>Secure Booking<br>100% Safe</p>
+    </div>
+    <div class="feature-box reveal">
+      <span class="feature-icon" style="background:#D1FAE5">✅</span>
+      <p>Easy Cancellation<br>Hassle-free</p>
+    </div>
+    <div class="feature-box reveal">
+      <span class="feature-icon" style="background:#EDE9FE">🏨</span>
+      <p>Handpicked Hotels<br>Top Rated</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section bg-alt">
+  <div class="container">
+    <h2 class="reveal">What Our Travelers Say <span>🧭</span></h2>
+    <div class="testi-wrap">
+      <button class="slider-btn prev" id="testiPrev" aria-label="Previous">‹</button>
+      <div class="testi-slider" id="testiSlider">
+        <div class="testi-card reveal">
+          <p class="quote">"Ghumna Jaam made our trip to Pokhara absolutely perfect! Best service and great deals."</p>
+          <div class="testi-user">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sophia Williams">
+            <div>
+              <strong>Sophia Williams</strong>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <p class="quote">"Amazing experience and very easy booking process. Highly recommend Ghumna Jaam!"</p>
+          <div class="testi-user">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="James Anderson">
+            <div>
+              <strong>James Anderson</strong>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <p class="quote">"Customer support was awesome and our Everest trek was unforgettable!"</p>
+          <div class="testi-user">
+            <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Olivia Martinez">
+            <div>
+              <strong>Olivia Martinez</strong>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn next" id="testiNext" aria-label="Next">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="newsletter reveal">
+      <div class="newsletter-text">
+        <h3>Get Exclusive Offers & Travel Inspiration</h3>
+        <p>Subscribe to our newsletter and never miss a deal.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">➤</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="about">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo footer-logo">
+        <span class="logo-icon">🏔️</span>
+        <span class="logo-text">GHUMNA JAAM</span>
+      </div>
+      <p>Explore Nepal. Create Memories.</p>
+      <p class="footer-tag">Your trusted travel partner for unforgettable journeys.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#" id="blog">Blog</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Support</h5>
+      <a href="#">FAQ</a>
+      <a href="#">Booking Help</a>
+      <a href="#">Refund Policy</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Top Destinations</h5>
+      <a href="#" id="hotels">Pokhara</a>
+      <a href="#" id="flights">Mustang</a>
+      <a href="#">Rara</a>
+      <a href="#">Chitwan</a>
+      <a href="#">Lumbini</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact Us</h5>
+      <p>📞 +977 1 234 5678</p>
+      <p>✉ info@ghumnajaam.com</p>
+      <p>📍 Thamel, Kathmandu, Nepal</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Ghumna Jaam. All Rights Reserved.</p>
+    <div class="payments">💳 VISA &nbsp; Mastercard &nbsp; PayPal &nbsp; Apple Pay</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
